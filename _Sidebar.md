@@ -1,10 +1,10 @@
-*Clothing
+* Clothing
 
 1. [Armors](Avali Armor)
 
 2. [Cosmetics](Avali Cosmetics)
 
-*Weapons
+* Weapons
 
 1. [Melee](Avali Melee Weapons)
 
@@ -14,7 +14,7 @@
 
 4. [Sheilds] (Avali Personal Defense Devices)
 
-*Placeables
+* Placeables
 
 1. [Blocks](Blocks)
 2. [Crafting Stations] (Crafting Stations)
