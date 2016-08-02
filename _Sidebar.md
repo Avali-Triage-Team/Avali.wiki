@@ -3,6 +3,7 @@
 1. [Armors](Avali Armor)
 2. [Cosmetics](Avali Cosmetics)
 
+***
 
 * Weapons
 
@@ -11,6 +12,7 @@
 3. [Avali Hunting Equipment] (Avali Hunting Equipment)
 4. [Sheilds] (Avali Personal Defense Devices)
 
+***
 
 * Placeables
 
