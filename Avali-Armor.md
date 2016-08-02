@@ -5,4 +5,4 @@ Not to be confused with a [Avali Cosmetics](Avali Cosmetics)
 ####The Avali armors use an Insert system where all armor the Avali are seen wearing are cosmetic and hold no actual armor rating.#
 --
 Tier 1 Inserts: Iron
-![A modern stahlhelm made of iron.](https://github.com/fevix/avali/items/armors/avali/avali-hat1/icons.png)
+![A modern stahlhelm made of iron.](https://github.com/Fevix/Avali/blob/master/items/armors/avali/avali-hat1/icons.png)
