@@ -1,8 +1,13 @@
-### There are many Armors that the Avali mod introduces into the universe of Starbound. This list will be an archive and will include how to craft them.
-Not to be confused with a [Avali Cosmetics](Avali Cosmetics)
-
+### There are many Armors that the Avali mod introduces into the universe of Starbound. This list will be an archive and will include how to craft them. Not to be confused with a [Avali Cosmetics](Avali Cosmetics)
 ***
-####The Avali armors use an Insert system where all armor the Avali are seen wearing are cosmetic and hold no actual armor rating.#
---
-Tier 1 Inserts: Iron
-![A modern stahlhelm made of iron.](https://github.com/Fevix/Avali/blob/master/items/armors/avali/avali-hat1/icons.png)
+####The Avali armors use an Insert system where all armor the Avali are seen wearing are cosmetic and hold no actual armor rating.
+***
+####Tier 1 Inserts: Iron
+
+![All of the following are made of iron; A modern styled Stahhelm; To the right is an chest plate; To the far right two thigh pads.](https://github.com/Fevix/Avali/blob/master/items/armors/avali/avali-tiered/tier1/icons.png) 
+
+Helmet Requirements: 3 Iron Bars and 5 Fabric combined at the Anvil.
+
+Chest Requirements: 5 Iron Bars, 5 Fabric and 1 String combined at the Anvil.
+
+Leg Requirements: 2 Iron Bars and 2 Fabric combined at the Anvil.
