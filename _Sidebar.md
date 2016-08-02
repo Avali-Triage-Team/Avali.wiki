@@ -12,7 +12,7 @@
 
 3. [Avali Hunting Equipment] (Avali Hunting Equipment)
 
-4. [Sheilds] (Avali Personal Defense Devices]
+4. [Sheilds] (Avali Personal Defense Devices)
 
 *Placeables
 
