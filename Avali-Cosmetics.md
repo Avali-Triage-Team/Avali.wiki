@@ -1,2 +1,2 @@
-# A list and archive of all Avali cosmetics and how to craft them.
+### There are many Cosmetics that the Avali mod introduces into the universe of Starbound. This list will be an archive and will include how to craft them.
 Not to be confused with a [Avali Armors](Avali Armor)
