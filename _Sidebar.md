@@ -17,6 +17,9 @@
 * Placeables
 
 1. [Blocks](Blocks)
+
 2. [Crafting Stations] (Crafting Stations)
+
 3. [Containers] (Avali Containers)
+
 4. [Decorations] (Avali Decor)
