@@ -1,0 +1,1 @@
+## There are many blocks that the Avali mod introduces into the universe of Starbound. This list will be an archive and will include how to craft them.
