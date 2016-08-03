@@ -3,7 +3,4 @@ This wiki is for the modification "Avali (Triage)" for the game Starbound owned 
 ***
 ***
 ***
-***
-***
-***
 #####Avali (Triage) is a mod based off of the original works of RyuujinnZERO on the Chucklefish Forums.
