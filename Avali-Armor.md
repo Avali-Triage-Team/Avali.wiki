@@ -66,15 +66,15 @@ Chest Requirements: XYZ
 
 Leg Requirements: XYZ
 
-####Tier 5s Inserts: <Metal Tier> ( avalitier5shead | avalitier5schest | avalitier5spants )
+####Tier 5s Inserts: Violium ( avalitier5shead | avalitier5schest | avalitier5spants )
 
-![All of the following are made of <Metal Tier>; A modern styled Stahhelm; To the right is an chest plate; To the far right two thigh pads.](http://i.imgur.com/e9yS7Df.png) 
+![All of the following are made of Violium; A modern styled Stahhelm; To the right is an chest plate; To the far right two thigh pads.](http://i.imgur.com/e9yS7Df.png) 
 
-Helmet Requirements: XYZ
+Helmet Requirements: 6 [Refined Violium](http://starbounder.org/Refined_Violium) and 1 [Canvas](http://starbounder.org/Canvas) combined at the [Separator](http://starbounder.org/Separator's_Table).
 
-Chest Requirements: XYZ
+Chest Requirements: 10 [Refined Violium](http://starbounder.org/Refined_Violium), 1 [Canvas](http://starbounder.org/Canvas) and 1 [Synthetic Material](http://starbounder.org/Synthetic_Material) combined at the [Separator](http://starbounder.org/Separator's_Table).
 
-Leg Requirements: XYZ
+Leg Requirements: 4 [Refined Violium](http://starbounder.org/Refined_Violium) and 1 [Canvas](http://starbounder.org/Canvas) combined at the [Separator](http://starbounder.org/Separator's_Table).
 
 ####Tier 6a Inserts: <Metal Tier> ( avalitier6ahead | avalitier6achest | avalitier6apants )
 
@@ -96,12 +96,12 @@ Chest Requirements: XYZ
 
 Leg Requirements: XYZ
 
-####Tier 6s Inserts: <Metal Tier> ( avalitier6shead | avalitier6schest | avalitier6spants )
+####Tier 6s Inserts: Solarium ( avalitier6shead | avalitier6schest | avalitier6spants )
 
-![All of the following are made of <Metal Tier>; A modern styled Stahhelm; To the right is an chest plate; To the far right two thigh pads.](http://i.imgur.com/TjRepdx.png) 
+![All of the following are made of Solarium; A modern styled Stahhelm; To the right is an chest plate; To the far right two thigh pads.](http://i.imgur.com/TjRepdx.png) 
 
-Helmet Requirements: XYZ
+Helmet Requirements: 12 Solarium Stars and 1 Avali Tier 5 Violium Helmet insert combined at the Separator.
 
-Chest Requirements: XYZ
+Chest Requirements: 20 Solarium Stars and 1 Avali Tier 5 Violium Chest insert combined at the Separator.
 
-Leg Requirements: XYZ
+Leg Requirements: 8 Solarium Stars and 1 Avali Tier 5 Violium Leg inserts combined at the Separator.
