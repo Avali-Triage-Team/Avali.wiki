@@ -15,7 +15,7 @@
 	
 ![All of the following are made of Tungsten; A modern styled Stahhelm; To the right is a chest plate; To the far right two thigh pads.](http://i.imgur.com/UQZpdiM.png) 
 	
-* Helmet Requirements: 6 [Tungsten Bars]](http://starbounder.org/Tungsten_Bar) and 1 [Cotton Wool](http://starbounder.org/Cotton_Wool)
+* Helmet Requirements: 6 [Tungsten Bars](http://starbounder.org/Tungsten_Bar) and 1 [Cotton Wool](http://starbounder.org/Cotton_Wool)
 	
 * Chest Requirements: 10 Tungsten Bars, 1 Cotton Wool, and 1 [Leather](http://starbounder.org/Leather)
 	
@@ -37,70 +37,70 @@
 	
 ![All of the following are made of Durasteel; A modern styled Stahhelm; To the right is a chest plate; To the far right two thigh pads.](http://i.imgur.com/UcJHa5M.png) 
 	
-* Helmet Requirements: XYZ
+* Helmet Requirements: 6 [Durasteel Bars](http://starbounder.org/Durasteel_Bars) and 1 [Leather](http://starbounder.org/Leather)
 	
-* Chest Requirements: XYZ
+* Chest Requirements: 10 Durasteel Bars, 3 Leather, and 1 [Silk](http://starbounder.org/Silk) 
 	
-* Leg Requirements: XYZ
+* Leg Requirements: 4 Durasteel Bars and 1 Leather
 
 #### 2. Tier 5 Accelerator Inserts: Aegisalt ( avalitier5ahead | avalitier5achest | avalitier5apants )
 	
 ![All of the following are made of Aegisalt; A modern styled Stahhelm; To the right is a chest plate; To the far right two thigh pads.](http://i.imgur.com/gFY4yNE.png) 
 	
-* Helmet Requirements: XYZ
+* Helmet Requirements: 6 [Refined Aegisalt](http://starbounder.org/Refined_Aegisalt), 1 [Leather](http://starbounder.org/Leather), and 1 [Synthetic Material](http://starbounder.org/Synthetic_Material)
 	
-* Chest Requirements: XYZ
+* Chest Requirements: 10 Refined Aegisalt, 1 Leather, and 1 Synthetic Material
 	
-* Leg Requirements: XYZ
+* Leg Requirements: 4 Refined Aegisalt, 1 Leather, and 1 Synthetic Material
 	
 #### 3. Tier 5 Manipulator Inserts: Ferozium ( avalitier5mhead | avalitier5mchest | avalitier5mpants )
 	
 ![All of the following are made of Ferozium; A modern styled Stahhelm; To the right is a chest plate; To the far right two thigh pads.](http://i.imgur.com/SUfYI4P.png) 
 	
-* Helmet Requirements: XYZ
+* Helmet Requirements: 6 [Refined Ferozium](http://starbounder.org/Refined_Ferozium) and 1 [Silk](http://starbounder.org/Silk) 
 	
-* Chest Requirements: XYZ
+* Chest Requirements: 10 Refined Ferozium, 1 Silk, and 1 [Synthetic Material](http://starbounder.org/Synthetic_Material)
 	
-* Leg Requirements: XYZ
+* Leg Requirements: 4 Refined Ferozium and 1 Silk
 	
 #### 4. Tier 5 Separator Inserts: Violium ( avalitier5shead | avalitier5schest | avalitier5spants )
 	
 ![All of the following are made of Violium; A modern styled Stahhelm; To the right is a chest plate; To the far right two thigh pads.](http://i.imgur.com/e9yS7Df.png) 
 	
-* Helmet Requirements: 6 [Refined Violium](http://starbounder.org/Refined_Violium) and 1 [Canvas](http://starbounder.org/Canvas) combined at the [Separator](http://starbounder.org/Separator's_Table).
+* Helmet Requirements: 6 [Refined Violium](http://starbounder.org/Refined_Violium) and 1 [Canvas](http://starbounder.org/Canvas)
 	
-* Chest Requirements: 10 Refined Violium, 1 Canvas and 1 [Synthetic Material](http://starbounder.org/Synthetic_Material) combined at the Separator
+* Chest Requirements: 10 Refined Violium, 1 Canvas and 1 [Synthetic Material](http://starbounder.org/Synthetic_Material)
 	
-* Leg Requirements: 4 Refined Violium and 1 Canvas combined at the Separator.
+* Leg Requirements: 4 Refined Violium and 1 Canvas
 	
 ***
-##Solarium-Infused Tiers
+##[Solarium-Infused](http://starbounder.org/Solarium_Star) Tiers
 #### 5. Tier 6 Accelerator Inserts: Solarium-infused Aegisalt ( avalitier6ahead | avalitier6achest | avalitier6apants )
 	
 ![All of the following are made of Solarium-infused Aegisalt; A modern styled Stahhelm; To the right is a chest plate; To the far right two thigh pads.](http://i.imgur.com/vc0ogb5.png) 
 	
-* Helmet Requirements: XYZ
+* Helmet Requirements: 12 Solarium Stars and 1 [Aegisalt Helmet Insert](https://github.com/Fevix/Avali/wiki/Avali-Armor/_edit#2-tier-5-accelerator-inserts-aegisalt--avalitier5ahead--avalitier5achest--avalitier5apants-)
 	
-* Chest Requirements: XYZ
+* Chest Requirements: 20 Solarium Stars and 1 [Aegisalt Vest Insert](https://github.com/Fevix/Avali/wiki/Avali-Armor/_edit#2-tier-5-accelerator-inserts-aegisalt--avalitier5ahead--avalitier5achest--avalitier5apants-)
 	
-* Leg Requirements: XYZ
+* Leg Requirements: 8 Solarium Stars and 1 [Aegisalt Leg Insert](https://github.com/Fevix/Avali/wiki/Avali-Armor/_edit#2-tier-5-accelerator-inserts-aegisalt--avalitier5ahead--avalitier5achest--avalitier5apants-)
 	
 #### 6. Tier 6 Manipulator Inserts: Solarium-Infused Ferozium ( avalitier6mhead | avalitier6mchest | avalitier6mpants )
 	
 ![All of the following are made of Solarium-Infused Ferozium; A modern styled Stahhelm; To the right is a chest plate; To the far right two thigh pads.](http://i.imgur.com/cD133NT.png) 
 	
-* Helmet Requirements: XYZ
+* Helmet Requirements: 12 Solarium Stars and 1 [Ferozium Helmet Insert](https://github.com/Fevix/Avali/wiki/Avali-Armor/_edit#3-tier-5-manipulator-inserts-ferozium--avalitier5mhead--avalitier5mchest--avalitier5mpants-)
 	
-* Chest Requirements: XYZ
+* Chest Requirements: 20 Solarium Stars and 1 [Ferozium Vest Insert](https://github.com/Fevix/Avali/wiki/Avali-Armor/_edit#3-tier-5-manipulator-inserts-ferozium--avalitier5mhead--avalitier5mchest--avalitier5mpants-)
 	
-* Leg Requirements: XYZ
+* Leg Requirements: 8 Solarium Stars and 1 [Ferozium Leg Insert](https://github.com/Fevix/Avali/wiki/Avali-Armor/_edit#3-tier-5-manipulator-inserts-ferozium--avalitier5mhead--avalitier5mchest--avalitier5mpants-)
 	
-#### 6. Tier 6 Separator Inserts: Solarium-infused Violium ( avalitier6shead | avalitier6s* Chest | avalitier6spants )
+#### 7. Tier 6 Separator Inserts: Solarium-infused Violium ( avalitier6shead | avalitier6s* Chest | avalitier6spants )
 	
 ![All of the following are made of Solarium-infused Violium; A modern styled Stahhelm; To the right is a chest plate; To the far right two thigh pads.](http://i.imgur.com/TjRepdx.png) 
 	
-* Helmet Requirements: 12 Solarium Stars and 1 Avali Tier 5 Violium insert.
+* Helmet Requirements: 12 Solarium Stars and 1 [Violium Helmet Insert](https://github.com/Fevix/Avali/wiki/Avali-Armor/_edit#7-tier-6-separator-inserts-solarium-infused-violium--avalitier6shead--avalitier6s-chest--avalitier6spants-)
 	
-* Chest Requirements: 20 Solarium Stars and 1 Avali Tier 5 Violium insert
+* Chest Requirements: 20 Solarium Stars and 1 [Violium Vest Insert](https://github.com/Fevix/Avali/wiki/Avali-Armor/_edit#7-tier-6-separator-inserts-solarium-infused-violium--avalitier6shead--avalitier6s-chest--avalitier6spants-)
 	
-* Leg Requirements: 8 Solarium Stars and 1 Avali Tier 5 Violium inserts
+* Leg Requirements: 8 Solarium Stars and 1 5 [Violium Leg Insert](https://github.com/Fevix/Avali/wiki/Avali-Armor/_edit#7-tier-6-separator-inserts-solarium-infused-violium--avalitier6shead--avalitier6s-chest--avalitier6spants-)
